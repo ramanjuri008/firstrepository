@@ -1,2 +1,3 @@
 hey
-get data from the user
+get data from the user]
+once you get the data delete it
